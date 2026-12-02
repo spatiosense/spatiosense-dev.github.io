@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "hashes": {
-    "web": "aef3c0993a9936f586d2c62bfb7c4bd35c3750507a329fef7c5b79f8f99b57c0",
+    "web": "2d42bfc896c56d9e09660b5cebfbd0164a7f018e36c8eb29230f6fde147e6824",
     "wasm": "7ccf9629efd94e6378554f6030d5a2d9b60bde63e6c1820bfebd44efd8998062",
     "assembly": "5129af2c16d30c681d1b25e458f174ca7f99a59f0b8b210d94345a0e95444848"
   },
   "webSource": {
     "branch": "main",
-    "commit": "a196dcd39b03ab691036a7be80fdc1019fda4b0a",
+    "commit": "ccbe46a57313da23584bd7c653afd47a41382b7e",
     "dirty": false,
-    "remoteMainCommit": "a196dcd39b03ab691036a7be80fdc1019fda4b0a"
+    "remoteMainCommit": "ccbe46a57313da23584bd7c653afd47a41382b7e"
   },
   "webArtifactHash": "2c9e4614a5ee4572ba45f05673b1bb959aac02fe36c37ececdc04aee6efeefc2"
 }
