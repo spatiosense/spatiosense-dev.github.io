@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "hashes": {
-    "web": "2d42bfc896c56d9e09660b5cebfbd0164a7f018e36c8eb29230f6fde147e6824",
-    "wasm": "7ccf9629efd94e6378554f6030d5a2d9b60bde63e6c1820bfebd44efd8998062",
+    "web": "fc9c113c70e2e73ac5aded357eff489b3b00554f15c14f60a8956429139cf205",
+    "wasm": "c568a4840e66b6af846133c001b0e194954f017ad2f0ae3936f8d4297245d37a",
     "assembly": "5129af2c16d30c681d1b25e458f174ca7f99a59f0b8b210d94345a0e95444848"
   },
   "webSource": {
     "branch": "main",
-    "commit": "ccbe46a57313da23584bd7c653afd47a41382b7e",
+    "commit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3",
     "dirty": false,
-    "remoteMainCommit": "ccbe46a57313da23584bd7c653afd47a41382b7e"
+    "remoteMainCommit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3"
   },
-  "webArtifactHash": "2c9e4614a5ee4572ba45f05673b1bb959aac02fe36c37ececdc04aee6efeefc2"
+  "webArtifactHash": "a46cc35aa981d70b18d5926a0366173b67437802745c54973c11f82904f5a4de"
 }

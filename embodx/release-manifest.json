@@ -5,12 +5,12 @@
     "webgpu",
     "webgl"
   ],
-  "sourceHash": "sha256:e2ba18847a0fec30dbff3d221fbb6542531f604836edf84900aa248bcf805961",
+  "sourceHash": "sha256:478d55e3ea5b79c3f113c1a523c0485b6bffb52229c670e03ad06733bd701f68",
   "build": {
-    "commit": "a196dcd39b03ab691036a7be80fdc1019fda4b0a",
+    "commit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3",
     "branch": "detached",
     "dirtyAtStart": false,
-    "startedAt": "2026-11-25T11:48:35.681Z",
+    "startedAt": "2026-12-18T11:37:22.177Z",
     "lto": "thin"
   },
   "artifacts": [
@@ -107,16 +107,16 @@
       "sha256": "ceb439c9187c5968cd37ec3d9a7e52f050cd172af6a03b12e0f029d9df9c141f"
     },
     {
-      "path": "webgl/embodx-e1c6e8087872b484_bg.wasm",
-      "sha256": "7f1b350a248fbc39b92498a3d3b49a310388779fb61d6f3e3a81549b6e5e1aab"
+      "path": "webgl/embodx-b06b9580b210e4e_bg.wasm",
+      "sha256": "f936e60e8a41946ba2c6c7e96ae1bd45e1a4d9fa706338262468ee7bcb88a300"
     },
     {
-      "path": "webgl/embodx-e1c6e8087872b484.js",
-      "sha256": "6a9c4937be0dd3ef42cc1664f61f4b5a3a16f035990a1063e47e8ff1d31bc033"
+      "path": "webgl/embodx-b06b9580b210e4e.js",
+      "sha256": "99e0d23b89971d3c9ceb0279cc9955d0ae51d9e18e8cf9e6a269f9f6c1afe7e7"
     },
     {
       "path": "webgl/index.html",
-      "sha256": "6811e9c265fa0eb06c917a31f9ce4d50cc5c75e71b993848c30c043df67fcd04"
+      "sha256": "5ed7dd30616fb96808406a768edbb0faa6ca8b80fd1cc47f64c6cda1bb3b34d8"
     },
     {
       "path": "webgl/snippets/bevy_gaussian_splatting-6cf776f7255c5542/src/render/webgl/sort_jobs.mjs",
@@ -140,7 +140,7 @@
     },
     {
       "path": "webgl/sog-codec/sog_codec_bg.wasm",
-      "sha256": "f75fc840f6dac18746e5bd9eca9697e35287cccd2ec9bc545247e361b15ae01d"
+      "sha256": "a111234dac62e6ae21c71f11cfb34d49b57da49cb59b9b49a7beeb8a78677c41"
     },
     {
       "path": "webgl/sog-codec/sog_codec.js",
@@ -251,16 +251,16 @@
       "sha256": "ceb439c9187c5968cd37ec3d9a7e52f050cd172af6a03b12e0f029d9df9c141f"
     },
     {
-      "path": "webgpu/embodx-f4db6d6a165ab787_bg.wasm",
-      "sha256": "d8b5b62ab7a7eda47087e8289f0794fc6d511524c08424591097a2cb5663760b"
+      "path": "webgpu/embodx-8484e2f3b9d3946c_bg.wasm",
+      "sha256": "1edc58acea73aacd24f8df6e112cc87c04f7db03a42287358486fbd23d0afc91"
     },
     {
-      "path": "webgpu/embodx-f4db6d6a165ab787.js",
-      "sha256": "2e4695d4d6ae2628d123153659e7e534daac96af64d04abf92cd3e513582d6e5"
+      "path": "webgpu/embodx-8484e2f3b9d3946c.js",
+      "sha256": "863983efc61a40d09d2eb0f3bcef5e901b46fb4d00163d95688ec6481ea6ac30"
     },
     {
       "path": "webgpu/index.html",
-      "sha256": "a13c1d91b8eff6d501464f4615b964c58bfb1faa811b8ff97621a9e82bd94ec0"
+      "sha256": "dab370e9693b461461dda5f989422905d762f6e94604db2f0a4a864a2bed2eb9"
     },
     {
       "path": "webgpu/snippets/bevy_gaussian_splatting-6cf776f7255c5542/src/render/webgl/sort_jobs.mjs",
@@ -284,7 +284,7 @@
     },
     {
       "path": "webgpu/sog-codec/sog_codec_bg.wasm",
-      "sha256": "f75fc840f6dac18746e5bd9eca9697e35287cccd2ec9bc545247e361b15ae01d"
+      "sha256": "a111234dac62e6ae21c71f11cfb34d49b57da49cb59b9b49a7beeb8a78677c41"
     },
     {
       "path": "webgpu/sog-codec/sog_codec.js",

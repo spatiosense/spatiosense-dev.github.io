@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "source": "ccbe46a57313da23584bd7c653afd47a41382b7e",
+  "source": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3",
   "backend": {
-    "image": "australia-southeast1-docker.pkg.dev/automated-defect-detection/spatiosense-backend/loco@sha256:385719870a9dec5daac1de2ba6b536e0f497f038f169292026f12a48ecc8fd93",
-    "fingerprint": "b7785d21f73eae6f8b1a8a7b05520132ff9aca80bcbca93f3c56208f061cafa1"
+    "image": "australia-southeast1-docker.pkg.dev/automated-defect-detection/spatiosense-backend/loco@sha256:a9bd50ebc123635d4ab6651803db12fdf2d287617df6b2c7f741dbfd6e256fbb",
+    "fingerprint": "75c3611c9ccef873b0c5c3a01dc8f580007cbcb0f0461f0776945da458ece863"
   },
-  "contentHash": "b4ba476e8603e22fa2e44872a4f6b9ef31fd84b8fb513f79ab36dddcdbbde6c8"
+  "contentHash": "5d891ebd101af0c2aaf70d991466a002a5252961077c3ba2e5311cd3694cacb6"
 }

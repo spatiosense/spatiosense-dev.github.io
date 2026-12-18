@@ -1,4 +1,4 @@
-import{r as Yr,j as Yu}from"./index-BOI_ALTM.js";/**
+import{r as Yr,j as Yu}from"./index-CxV3Onz7.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT

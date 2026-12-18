@@ -2,22 +2,22 @@
   "schema": 1,
   "channel": "prod",
   "source": {
-    "commit": "ccbe46a57313da23584bd7c653afd47a41382b7e",
+    "commit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3",
     "branch": "main",
     "dirty": false
   },
   "build": {
-    "timestamp": "2026-12-02T00:21:01.154Z",
-    "artifactHash": "sha256:4669a54315a5f52b79b503778c3aec64c264d88e563ba45bacf867e0a913932d"
+    "timestamp": "2026-12-18T12:07:17.771Z",
+    "artifactHash": "sha256:55270df18d71966db6fed70ad2fe963d99bfaea0fd55d5d559be59a30462e0a2"
   },
   "embodx": {
-    "commit": "a196dcd39b03ab691036a7be80fdc1019fda4b0a",
+    "commit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3",
     "branch": "detached",
     "dirtyAtStart": false,
-    "startedAt": "2026-11-25T11:48:35.681Z",
+    "startedAt": "2026-12-18T11:37:22.177Z",
     "lto": "thin"
   },
   "release": {
-    "commit": "ccbe46a57313da23584bd7c653afd47a41382b7e"
+    "commit": "2a3ad27a2e1edc7d36c36b67cac8b0788ee9f3a3"
   }
 }
